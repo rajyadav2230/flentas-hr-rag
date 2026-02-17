@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pinecone
+boto3
+python-dotenv
+langchain
+langchain-community
+pydantic
+tiktoken
+pypdf
